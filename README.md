@@ -1,16 +1,31 @@
-## Hi there 👋
+# Linfei (Sophie) Shan
 
-<!--
-**Linfei-Shan/Linfei-Shan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Economics undergraduate at the University of California, Santa Barbara.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in understanding economic behavior and real-world problems through economic theory, quantitative analysis, and data visualization.
+
+## Education
+
+- University of California, Santa Barbara
+- Economics, Undergraduate
+
+## Academic Interests
+
+- Applied Economics
+- Microeconomics
+- Econometrics
+- Data Analytics
+- Economic Policy
+
+## Currently Learning
+
+- Python for Data Analysis
+- Statistical Methods
+- Git and GitHub
+- Data Visualization
+
+## Projects
+
+I am currently developing my academic portfolio. Future projects will explore economic theory, empirical research, and real-world data.
